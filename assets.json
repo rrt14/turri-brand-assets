@@ -1,0 +1,339 @@
+{
+  "groups": [
+    [
+      "stacked",
+      "Stacked Logo"
+    ],
+    [
+      "arched",
+      "Arched Logo"
+    ],
+    [
+      "lockup",
+      "Full Lockup"
+    ],
+    [
+      "wordmark",
+      "TURRI Wordmark"
+    ],
+    [
+      "new",
+      "New"
+    ],
+    [
+      "archive",
+      "Archive"
+    ]
+  ],
+  "cards": [
+    {
+      "group": "stacked",
+      "title": "Stacked Logo — Navy",
+      "description": "The primary Turri Productions logo: white type on our deep brand navy. The go-to for title cards, decks and partner pages.",
+      "preview": "Turri-Productions_Banner_Centered.webp",
+      "stage": "fill",
+      "dims": "4320 × 2592",
+      "background": "Navy background",
+      "files": [
+        {
+          "name": "Turri-Productions_Banner_Centered.png",
+          "label": "PNG"
+        }
+      ]
+    },
+    {
+      "group": "stacked",
+      "title": "Stacked Logo — Alternate Navy",
+      "description": "Same lockup on a slightly lighter, warmer navy. Use it when the primary navy reads too dark on screen.",
+      "preview": "Turri-Productions_Banner_Alternate.webp",
+      "stage": "fill",
+      "dims": "4320 × 2592",
+      "background": "Navy background",
+      "files": [
+        {
+          "name": "Turri-Productions_Banner_Alternate.png",
+          "label": "PNG"
+        }
+      ]
+    },
+    {
+      "group": "stacked",
+      "title": "Stacked Logo — Navy on White",
+      "description": "Navy type on a white background. Best for print, documents and light layouts.",
+      "preview": "Turri-Productions_Banner_Navy-Text.webp",
+      "stage": "fill",
+      "dims": "4320 × 2592",
+      "background": "White background",
+      "files": [
+        {
+          "name": "Turri-Productions_Banner_Navy-Text.png",
+          "label": "PNG"
+        }
+      ]
+    },
+    {
+      "group": "stacked",
+      "title": "Stacked Logo — Navy, Transparent",
+      "description": "Navy type with no background, for placing the logo over your own light-colored artwork or photo.",
+      "preview": "Turri-Productions_Banner_Navy-Text-Transparent.webp",
+      "stage": "check",
+      "dims": "4320 × 2592",
+      "background": "Transparent",
+      "files": [
+        {
+          "name": "Turri-Productions_Banner_Navy-Text-Transparent.png",
+          "label": "PNG"
+        }
+      ]
+    },
+    {
+      "group": "stacked",
+      "title": "Stacked Logo — White Vector",
+      "description": "The stacked logo as editable vector artwork in white, for designers, signage and apparel. Scales to any size.",
+      "preview": "Turri-Productions_Logo_Front.webp",
+      "stage": "dark",
+      "dims": "Vector",
+      "background": "Transparent",
+      "files": [
+        {
+          "name": "Turri-Productions_Logo_Front.ai",
+          "label": "AI"
+        },
+        {
+          "name": "Turri-Productions_Logo_Front.eps",
+          "label": "EPS"
+        }
+      ]
+    },
+    {
+      "group": "stacked",
+      "title": "Banner — 3×5 Print Files",
+      "description": "Print-ready banner layout with turriproductions.com underneath. Hand these to a printer for banners and step-and-repeats.",
+      "preview": "Turri-Productions_Banner_Print.webp",
+      "stage": "fill",
+      "dims": "3 × 5 ft",
+      "background": "Navy background",
+      "files": [
+        {
+          "name": "Turri-Productions_Banner_3x5-Print.eps",
+          "label": "EPS"
+        },
+        {
+          "name": "Turri-Productions_Banner_Layout-02.ai",
+          "label": "AI"
+        },
+        {
+          "name": "Turri-Productions_Banner_Layout-02-Vector.ai",
+          "label": "AI · outlined"
+        }
+      ]
+    },
+    {
+      "group": "arched",
+      "title": "Arched Logo — Navy",
+      "description": "The collegiate-style arched mark with LA+OC, white on navy. Our apparel and merch look.",
+      "preview": "Turri-Productions_Hat_Default.webp",
+      "stage": "fill",
+      "dims": "3840 × 2160",
+      "background": "Navy background",
+      "files": [
+        {
+          "name": "Turri-Productions_Hat_Default.png",
+          "label": "PNG"
+        }
+      ]
+    },
+    {
+      "group": "arched",
+      "title": "Arched Logo — Navy on White",
+      "description": "Arched mark in navy on a white background.",
+      "preview": "Turri-Productions_Hat_Navy.webp",
+      "stage": "fill",
+      "dims": "3840 × 2160",
+      "background": "White background",
+      "files": [
+        {
+          "name": "Turri-Productions_Hat_Navy.png",
+          "label": "PNG"
+        }
+      ]
+    },
+    {
+      "group": "arched",
+      "title": "Arched Logo — Navy, Transparent",
+      "description": "Arched mark in navy with no background, for use over light colors and photos.",
+      "preview": "Turri-Productions_Hat_Navy-Transparent.webp",
+      "stage": "check",
+      "dims": "3840 × 2160",
+      "background": "Transparent",
+      "files": [
+        {
+          "name": "Turri-Productions_Hat_Navy-Transparent.png",
+          "label": "PNG"
+        }
+      ]
+    },
+    {
+      "group": "arched",
+      "title": "Arched Logo — White Vector",
+      "description": "Arched mark as an SVG in off-white. Editable and sharp at any size; use on dark backgrounds.",
+      "preview": "Turri-Productions_Hat_Vector.webp",
+      "stage": "dark",
+      "dims": "Vector",
+      "background": "Transparent",
+      "files": [
+        {
+          "name": "Turri-Productions_Hat_Vector.svg",
+          "label": "SVG"
+        }
+      ]
+    },
+    {
+      "group": "lockup",
+      "title": "Full Lockup — Navy Square",
+      "description": "Turri Productions, creative content agency, LA+OC, on a navy square. Great for social avatars and end cards.",
+      "preview": "Turri-Productions_Logo_Back-2026.webp",
+      "stage": "fill",
+      "dims": "2400 × 2400",
+      "background": "Navy background",
+      "files": [
+        {
+          "name": "Turri-Productions_Logo_Back-2026.png",
+          "label": "PNG"
+        }
+      ]
+    },
+    {
+      "group": "lockup",
+      "title": "Full Lockup — Charcoal, Transparent",
+      "description": "The full lockup in charcoal with no background, plus editable source files.",
+      "preview": "Turri-Productions_Logo_Back-2025.webp",
+      "stage": "check",
+      "dims": "554 × 345",
+      "background": "Transparent",
+      "files": [
+        {
+          "name": "Turri-Productions_Logo_Back-2025.png",
+          "label": "PNG"
+        },
+        {
+          "name": "Turri-Productions_Logo_Back-2025.ai",
+          "label": "AI"
+        },
+        {
+          "name": "Turri-Productions_Logo_Back-2025.eps",
+          "label": "EPS"
+        }
+      ]
+    },
+    {
+      "group": "wordmark",
+      "title": "TURRI Wordmark — Atmospheric",
+      "description": "The short TURRI wordmark over a dark, smoky texture. Made for social and video.",
+      "preview": "Turri-Productions_Logo.webp",
+      "stage": "fill",
+      "dims": "1080 × 1080",
+      "background": "Textured background",
+      "files": [
+        {
+          "name": "Turri-Productions_Logo.png",
+          "label": "PNG"
+        }
+      ]
+    },
+    {
+      "group": "wordmark",
+      "title": "TURRI Wordmark — Charcoal Square",
+      "description": "TURRI in white on a flat charcoal square.",
+      "preview": "Turri-Productions_Logo_Large.webp",
+      "stage": "fill",
+      "dims": "1080 × 1080",
+      "background": "Charcoal background",
+      "files": [
+        {
+          "name": "Turri-Productions_Logo_Large.png",
+          "label": "PNG"
+        }
+      ]
+    },
+    {
+      "group": "wordmark",
+      "title": "TURRI Wordmark — White, Transparent",
+      "description": "TURRI in white with no background, for overlays on footage and dark graphics. Small file, best at small sizes.",
+      "preview": "Turri-Productions_Logo_White-Transparent.webp",
+      "stage": "dark",
+      "dims": "426 × 137",
+      "background": "Transparent",
+      "files": [
+        {
+          "name": "Turri-Productions_Logo_White-Transparent.png",
+          "label": "PNG"
+        }
+      ]
+    },
+    {
+      "group": "archive",
+      "title": "Square Logo — Navy (Archive)",
+      "description": "Earlier TURRI PRODUCTIONS square in a bold sans-serif, with its layered Photoshop file.",
+      "preview": "Turri-Productions_Logo_Square.webp",
+      "stage": "fill",
+      "dims": "1000 × 1000",
+      "background": "Navy background",
+      "files": [
+        {
+          "name": "Turri-Productions_Logo_Square.png",
+          "label": "PNG"
+        },
+        {
+          "name": "Turri-Productions_Logo_Square.psd",
+          "label": "PSD"
+        }
+      ]
+    },
+    {
+      "group": "archive",
+      "title": "Web Banner 2024 (Archive)",
+      "description": "Slim TURRI header bar from the 2024 site.",
+      "preview": "Turri-Productions_Logo_Banner-2024.webp",
+      "stage": "fill",
+      "dims": "1366 × 198",
+      "background": "Navy bar",
+      "files": [
+        {
+          "name": "Turri-Productions_Logo_Banner-2024.png",
+          "label": "PNG"
+        }
+      ]
+    },
+    {
+      "group": "archive",
+      "title": "TURRI Square — Charcoal (Archive)",
+      "description": "Earlier version of the charcoal TURRI square.",
+      "preview": "Turri-Productions_Logo_Large-Archive.webp",
+      "stage": "fill",
+      "dims": "1080 × 1080",
+      "background": "Charcoal background",
+      "files": [
+        {
+          "name": "Turri-Productions_Logo_Large-Archive.png",
+          "label": "PNG"
+        }
+      ]
+    },
+    {
+      "group": "archive",
+      "title": "Facebook Cover (Archive)",
+      "description": "Facebook cover image with the creative content agency tagline.",
+      "preview": "Turri-Productions_Social_Facebook-Cover.webp",
+      "stage": "fill",
+      "dims": "820 × 312",
+      "background": "Photo",
+      "files": [
+        {
+          "name": "Turri-Productions_Social_Facebook-Cover.png",
+          "label": "PNG"
+        }
+      ]
+    }
+  ]
+}

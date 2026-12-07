@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turri Productions — Brand Assets</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#020B3B;--navy2:#0A1E41;--ink:#14162A;--muted:#5E6275;--line:#E3E2DC;--paper:#F7F6F2;--card:#FFFFFF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,-apple-system,sans-serif;background:var(--paper);color:var(--ink);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1180px;margin:0 auto;padding:40px 24px 56px}
+header{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-end;justify-content:space-between;padding-bottom:28px;border-bottom:1px solid var(--line)}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:700;font-size:clamp(36px,6vw,56px);line-height:.95;letter-spacing:.01em;text-transform:uppercase;color:var(--navy);margin-top:6px}
+.lede{max-width:560px;color:var(--muted);margin-top:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 14px/1 Inter,sans-serif;text-decoration:none;border-radius:6px;padding:12px 16px;cursor:pointer;border:1px solid var(--navy);transition:background .15s,color .15s}
+.btn svg{width:16px;height:16px;flex:none}
+.btn-primary{background:var(--navy);color:#fff}.btn-primary:hover{background:var(--navy2)}
+.btn-ghost{background:transparent;color:var(--navy);border-color:var(--line)}.btn-ghost:hover{border-color:var(--navy)}
+.btn small{font-weight:500;opacity:.7}
+.btn:focus-visible,.chip:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
+.chip{font:500 13px/1 Inter,sans-serif;padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.stage{position:relative;aspect-ratio:16/10;overflow:hidden;background:#ECEBE6;border-bottom:1px solid var(--line)}
+.stage img{position:absolute;inset:12% 14%;width:72%;height:76%;object-fit:contain;display:block}
+.stage.fill img{filter:drop-shadow(0 1px 3px rgba(0,0,0,.15))}
+.stage.dark{background:var(--navy)}
+.stage.check{background-color:#fff;background-image:linear-gradient(45deg,#e9e9e9 25%,transparent 25%),linear-gradient(-45deg,#e9e9e9 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#e9e9e9 75%),linear-gradient(-45deg,transparent 75%,#e9e9e9 75%);background-size:16px 16px;background-position:0 0,0 8px,8px -8px,-8px 0}
+.body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+h2{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:600;font-size:22px;line-height:1.1;letter-spacing:.01em;color:var(--navy)}
+.nop{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:600 13px Inter,sans-serif;letter-spacing:.1em;color:var(--muted)}
+.desc{color:var(--muted);font-size:14px}
+.meta{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12px;color:var(--muted);background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:3px 7px}
+.dl{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
+.dl .btn{padding:10px 13px;font-size:13px}
+.note{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;display:grid;gap:6px}
+.note b{color:var(--ink);font-weight:600}
+.note a{color:var(--navy)}
+@media (max-width:520px){.wrap{padding:28px 16px 40px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <div class="eyebrow">Turri Productions · Creative Content Agency</div>
+    <h1>Brand Assets</h1>
+    <p class="lede">Official Turri Productions logos. Preview each version, then download only the ones you need. Use transparent versions over your own backgrounds.</p>
+  </div>
+  <a class="btn btn-primary" href="files/Turri-Productions_Brand_Assets_All.zip" download>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
+    Download everything <small id="zipsize">ZIP</small>
+  </a>
+</header>
+<nav id="filters" aria-label="Filter logos"></nav>
+<main class="grid" id="grid"></main>
+<div class="note">
+  <div><b>Which file do I need?</b> PNG works in slides, documents, websites and video. AI, EPS, SVG and PSD are editable source files for designers and printers.</div>
+  <div><b>Please don't</b> stretch, recolor, or add effects to the logos. Questions or a format you don't see here? <a href="mailto:ryan@turriproductions.com">ryan@turriproductions.com</a></div>
+</div>
+</div>
+<script>
+let DATA = [], GROUPS = [];
+const ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>';
+const fmt = b => b >= 1048576 ? (b/1048576).toFixed(1)+' MB' : Math.max(1,Math.round(b/1024))+' KB';
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const grid = document.getElementById('grid'), nav = document.getElementById('filters');
+function render(g){
+  grid.innerHTML = DATA.filter(c => g==='all' || c.g===g).map(c => `
+  <article class="card">
+    <div class="stage ${c.s}">${c.p ? `<img src="${c.p}" alt="${esc(c.t)} preview" loading="lazy">` : `<span class="nop">${esc(c.f.map(f=>f.l).join(" · "))}</span>`}</div>
+    <div class="body">
+      <h2>${esc(c.t)}</h2>
+      ${c.d ? `<p class="desc">${esc(c.d)}</p>` : ""}
+      <div class="meta">${[c.dims,c.bg].filter(Boolean).map(x=>`<span class="tag">${esc(x)}</span>`).join("")}</div>
+      <div class="dl">${c.f.map((f,i) => `<a class="btn ${i?'btn-ghost':'btn-primary'}" href="files/${f.n}" download="${f.n}">${ICON}${f.l} <small>${fmt(f.b)}</small></a>`).join('')}</div>
+    </div>
+  </article>`).join('');
+  [...nav.children].forEach(b => b.setAttribute('aria-pressed', b.dataset.g===g));
+  postHeight();
+}
+
+nav.addEventListener('click', e => { const b = e.target.closest('.chip'); if (b) render(b.dataset.g); });
+// Tell a parent page our height (for embeds that auto-resize).
+function postHeight(){ try { parent.postMessage({type:'turri-assets-height', height:document.documentElement.scrollHeight}, '*'); } catch(e){} }
+window.addEventListener('load', postHeight); window.addEventListener('resize', postHeight);
+fetch('manifest.json', {cache:'no-cache'}).then(r => r.json()).then(m => {
+  DATA = m.cards; GROUPS = [["all","All"], ...m.groups];
+  document.getElementById('zipsize').textContent = 'ZIP · ' + fmt(m.zip);
+  nav.innerHTML = GROUPS.map(([k,l]) => `<button class="chip" data-g="${k}">${l}</button>`).join('');
+  render('all');
+});
+</script>
+</body>
+</html>
